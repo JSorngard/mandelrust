@@ -7,7 +7,7 @@ edition = "2021"
 image = {version = "0.25", default-features = false, features = ["png"]}
 
 [dev-dependencies]
-approx = "0.5"
+approx = "0.7"
 itertools = "0.15"
 criterion = {version = "0.8", features = ["html_reports"]}
 
